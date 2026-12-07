@@ -1,0 +1,16 @@
+# Số liệu lượt BEFORE tổng hợp từ review_log.csv (Role E gửi C)
+# Lưu ý: C kiểm tra lại sample_n khớp với reports/before/summary.json của máy C
+layers:
+  - name: A_state_frames
+    sample_n: 1440        # 3 clip x 480 frames (C đối chiếu lại summary.json)
+    confirmed_errors: 960 # MULTIPLE_DRIVER (480) + EYE_AGGREGATE_MISMATCH (14) + UNKNOWN_NO_REASON (466)
+  - name: A_landmark_points
+    sample_n: 600         # 12 ảnh x 50 điểm
+    confirmed_errors: 200 # 4 ảnh bị BAD_GROUP (c3 f95, f170, f217 và c3r f0) x 50 điểm
+  - name: B_events
+    sample_n: 9           # 3 clip x 3 loại event (C đối chiếu lại summary.json)
+    confirmed_errors: 2   # 2 lỗi EVENT_STATE_CONFLICT trên g01-c1
+    critical_unresolved: 1 # EVENT_DURATION-af1e991e14 (unresolved, chờ đối chiếu video)
+permission_ok: true
+reference_ok: false       # Chưa có agreement.json để phân xử A vs D
+review_complete: false    # Đang ở lượt before, chưa sửa xong

@@ -1,0 +1,107 @@
+{
+  "note": "Automatic flags are review requests, not confirmed label errors. Confirmed errors require reviewer decisions.",
+  "meta": {
+    "rules": [
+      "ADAPTER_WARNING",
+      "BAD_FRAME_MAP",
+      "BAD_GROUP",
+      "DELETED_FRAME",
+      "DUPLICATE_POINT_ID",
+      "EVENT_DURATION",
+      "EVENT_OVERLAP",
+      "EVENT_RANGE",
+      "EVENT_STATE_CONFLICT",
+      "EVENT_UNKNOWN",
+      "EXPORT_CONFLICT",
+      "EXPORT_COVERAGE",
+      "EYE_AGGREGATE_MISMATCH",
+      "INVALID_COORD",
+      "MISSING_DRIVER",
+      "MISSING_FIELD",
+      "MISSING_POINT_ID",
+      "MULTIPLE_DRIVER",
+      "NO_PERMISSION",
+      "OUTSIDE_REASON",
+      "OUT_OF_FRAME_VISIBLE",
+      "REVIEW_FLAG",
+      "SCHEMA_ENUM",
+      "UNKNOWN_NO_REASON",
+      "VISIBILITY_MIN"
+    ],
+    "guideline_version": "dms-lab-v1.1",
+    "annotation_version": "131b9e8ff1ab,1b912aad0006,1bf9c2a8c594,bf1a5278bea2,d034740fa3ad,fd121abba715",
+    "by_modality": {
+      "synthetic_rgb": 9,
+      "n/a": 1
+    },
+    "by_scenario": {
+      "fatigue": 4,
+      "occlusion": 5,
+      "n/a": 1
+    },
+    "by_annotator": "n/a (set annotator_id in assignments.csv)"
+  },
+  "units_checked": {
+    "clips": 3,
+    "state_frames": 1440,
+    "state_frames_visible": 1432,
+    "state_frames_unknown_any": 509,
+    "events": 6,
+    "events_confirmed": 5,
+    "events_pending": 1,
+    "landmark_images": 12,
+    "landmark_faces": 12,
+    "landmark_points": 600
+  },
+  "flags_total": 10,
+  "by_severity": {
+    "blocker": 0,
+    "error": 8,
+    "review": 2
+  },
+  "by_rule": {
+    "BAD_GROUP": 4,
+    "EVENT_DURATION": 1,
+    "EVENT_STATE_CONFLICT": 2,
+    "EYE_AGGREGATE_MISMATCH": 1,
+    "MULTIPLE_DRIVER": 1,
+    "UNKNOWN_NO_REASON": 1
+  },
+  "by_rule_severity": {
+    "BAD_GROUP": {
+      "error": 4
+    },
+    "EVENT_DURATION": {
+      "review": 1
+    },
+    "EVENT_STATE_CONFLICT": {
+      "error": 2
+    },
+    "EYE_AGGREGATE_MISMATCH": {
+      "error": 1
+    },
+    "MULTIPLE_DRIVER": {
+      "error": 1
+    },
+    "UNKNOWN_NO_REASON": {
+      "review": 1
+    }
+  },
+  "by_clip": {
+    "g01-c1": 4,
+    "g01-c3": 5,
+    "g01-c3r": 1
+  },
+  "by_modality": {
+    "synthetic_rgb": 9,
+    "n/a": 1
+  },
+  "by_scenario": {
+    "fatigue": 4,
+    "occlusion": 5,
+    "n/a": 1
+  },
+  "confirmed_errors": 0,
+  "blockers": 0,
+  "accuracy": "not_evaluated"
+}

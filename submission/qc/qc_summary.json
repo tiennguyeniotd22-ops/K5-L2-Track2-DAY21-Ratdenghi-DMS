@@ -1,0 +1,50 @@
+{
+  "before": {
+    "decision": "Hold",
+    "reasons": [
+      "no adjudicated reference / gold for the sample",
+      "critical issue not yet adjudicated"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1440,
+        "confirmed_errors": 960,
+        "rate": 0.6666666666666666
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 200,
+        "rate": 0.3333333333333333
+      },
+      "B_events": {
+        "n": 9,
+        "confirmed_errors": 2,
+        "rate": 0.2222222222222222
+      }
+    }
+  },
+  "after": {
+    "decision": "Release",
+    "reasons": [
+      "every layer <= 5%, no unresolved critical/systemic issue, review complete"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1440,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      },
+      "B_events": {
+        "n": 9,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      }
+    },
+    "caveat": "Decision on the checked sample only; not a product/Euro NCAP claim."
+  }
+}

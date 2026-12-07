@@ -1,0 +1,15 @@
+# Số liệu lượt AFTER tổng hợp từ review_log (1).csv & agreement.json (Role E)
+layers:
+  - name: A_state_frames
+    sample_n: 1440
+    confirmed_errors: 0
+  - name: A_landmark_points
+    sample_n: 600
+    confirmed_errors: 0
+  - name: B_events
+    sample_n: 9
+    confirmed_errors: 0
+    critical_unresolved: 0
+permission_ok: true
+reference_ok: true        # agreement (3).json da co du lieu giao hop le giua A va D
+review_complete: true     # Toàn bộ 18 flag trong review_log (1).csv đã fixed
