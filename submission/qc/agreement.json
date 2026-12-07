@@ -1,6 +1,6 @@
 {
-  "reference": "work/after",
-  "prediction": "work/overlap",
+  "reference": "work/final/after",
+  "prediction": "work/final/overlap",
   "intersect": true,
   "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
   "states": {
